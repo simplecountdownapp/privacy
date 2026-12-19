@@ -1,5 +1,10 @@
 # Privacy Policy
 
+> **This page has moved.** The current Simple Count privacy policy is at
+> **https://simplecountapp.com/privacy/**. The text below is the older version
+> (October 13, 2026), kept for reference only; where they differ, the policy
+> on simplecountapp.com applies.
+
   **Last updated: October 13, 2026**
 
   ## Overview
